@@ -42,7 +42,7 @@
     "minimatch@^10.0.0": "^11.0.10",
     "css-what@^7.0.0": "^8.1.0",
     "@angular/cli": {
-      "tar": "^8.1.9"
+      "tar": "^8.2.2"
     },
     "@angular/build": {
       "beasties": "^0.5.7"
